@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "114112892794",
+    "project_id": "studee-6720c",
+    "storage_bucket": "studee-6720c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114112892794:android:21fe74c801a6c1d95b10c3",
+        "android_client_info": {
+          "package_name": "com.example.a220969_rimaniza_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1mnyuzGuHbXkvk9R1RO7ae1o-xKtDIdw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
