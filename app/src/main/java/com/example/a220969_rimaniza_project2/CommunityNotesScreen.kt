@@ -210,15 +210,14 @@ fun CommunityNotesScreen(
                     "Community Notes"
                 } else {
                     "Note Details"
-                },
-                {
-                    if (selected != null) {
-                        selected = null
-                    } else {
-                        back()
-                    }
                 }
-            )
+            ) {
+                if (selected != null) {
+                    selected = null
+                } else {
+                    back()
+                }
+            }
         }
     ) { padding ->
 
